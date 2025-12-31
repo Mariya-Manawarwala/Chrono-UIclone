@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+.main-project-container {
+  background-image: radial-gradient(#d1d5db 1px, transparent 1px);
+  background-size: 40px 40px;
+  color: #1f2937;
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.dashboard-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo-text {
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+.logo-icon {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: #9ca3af;
+}
+.dot.blue {
+  background: #3b82f6;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #4b5563;
+  margin: 0 15px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.btn-demo {
+  background: transparent;
+  border: 1px solid #d1d5db;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #1f2937;
+  font-weight: 600;
+  margin-left: 10px;
+}
+
+.hero-section {
+  text-align: center;
+  padding-top: 80px;
+  position: relative;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+.hero-subtitle {
+  font-size: 1.1rem;
+  color: #6b7280;
+  margin-bottom: 40px;
+}
+
+.btn-primary {
+  background: #3b82f6;
+  color: white;
+  padding: 15px 35px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.3);
+}
+
+.visual-container {
+  margin-top: 60px;
+  position: relative;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.main-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  z-index: 2;
+}
+
+.float-card {
+  position: absolute;
+  z-index: 5;
+}
+
+.sticky-note.top-left {
+  top: 10%;
+  left: 0px;
+  width: 9%;
+}
+
+.task-card.bottom-left {
+  bottom: 0%;
+  left: 10%;
+}
+.task-card.bottom-left img {
+  height: auto;
+  width: 70%;
+}
+
+.integrations.bottom-right {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  width: 13%;
+  bottom: 10%;
+  right: 5%;
+}
+
+@media (max-width: 1024px) {
+  .main-nav,
+  .auth-buttons {
+    display: none;
+  }
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  .float-card {
+    display: none;
+  }
+}
